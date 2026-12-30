@@ -15,7 +15,8 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onAddToCart }
       <div className="product-info">
         <span className="badge">{product.category}</span>
         <h4>{product.name}</h4>
-        <p>₹{product.price} / {product.unit}</p>
+       <p>₹{product.price} / {product.unit}</p>
+<small>{outOfStock ? 'Currently unavailable' : `${product.stock} in stock`}</small>
         <button
           type="button"
           disabled={outOfStock}
